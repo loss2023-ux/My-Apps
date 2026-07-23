@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    image: wealthai-app:latest
+    container_name: wealthai_app
+    ports:
+      - "3030:3000" # 左侧是宿主机端口 (你可以改成任意未被占用的端口，比如 3030, 8888 等)，右侧容器内端口必须保持 3000
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+    env_file:
+      - .env
+    restart: unless-stopped

@@ -1,0 +1,6 @@
+{
+  "name": "WealthAI Companion",
+  "description": "An AI-powered offline-first financial tracker with premium insights, shared ledgers, and automated goal strategies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
